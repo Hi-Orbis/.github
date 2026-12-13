@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
-  <title id="title">Orbis-SDK</title>
+  <title id="title">Hi Orbis</title>
   <rect width="1200" height="240" rx="22" fill="#f5f8f8"/>
   <g transform="translate(993 120)" stroke="#006f65" fill="none">
     <circle r="162" opacity=".16" stroke-dasharray="3 7"/>
@@ -18,7 +18,7 @@
     <circle cx="10" cy="-68" r="9" fill="none" stroke="#006f65" stroke-width="2"/>
     <circle cx="10" cy="-68" r="4"/>
     <text x="32" y="-62" font-family="ui-monospace,monospace" font-size="16" letter-spacing="3">ORBIS / OPEN SDK</text>
-    <text y="15" font-size="64" font-weight="700" letter-spacing="-1.6" fill="#14191c">Orbis-SDK</text>
+    <text y="15" font-size="64" font-weight="700" letter-spacing="-1.6" fill="#14191c">Hi Orbis</text>
     <text y="69" font-size="22">开放连接器 · 让数据与体验各司其职</text>
   </g>
 </svg>
