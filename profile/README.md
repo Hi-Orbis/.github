@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hi-orbis/.github/main/assets/org-hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/hi-orbis/.github/main/assets/org-hero-light.svg" width="100%" alt="Hi Orbis · 开放连接器">
+  <img src="https://raw.githubusercontent.com/hi-orbis/.github/main/assets/org-hero-light.svg" width="100%" alt="Orbis">
 </picture>
 
 ## Hi Orbis
