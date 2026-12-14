@@ -14,7 +14,7 @@ Orbis 是个人阅读、影像与音乐空间。你可以直接打开本地书�
 | 入口 | 用途 |
 | --- | --- |
 | [在线开发手册（Notebook & AI Prompt）](https://hi-orbis.github.io/orbis-connector-starter/) | 选模板、查接口、复制开发提示词 |
-| [下载 Orbis](https://hi-orbis.github.io/#download) | 查看 iOS 和 Android 下载入口 |
+| [下载 Orbis](https://hi-orbis.github.io/#download) | 查看客户端获取渠道（暂未开放，可先了解插件开发） |
 | [AI 开发完整上下文（`llms-full.txt`）](https://hi-orbis.github.io/orbis-connector-starter/llms-full.txt) | 将契约、模板与脱敏样本交给助手 |
 | [官方公版示范订阅源（`index.json`）](https://hi-orbis.github.io/orbis-connector-starter/index.json) | 在 Orbis 中手动订阅，按需安装 |
 | [连接器脚手架与模板库](https://github.com/hi-orbis/orbis-connector-starter) | 创建连接器、离线验证并自托管目录 |
