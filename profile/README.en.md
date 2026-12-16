@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis website](https://hi-orbis.github.io/?lang=en) · [Open Connector SDK & developer notebook](https://hi-orbis.github.io/orbis-connector-starter/?lang=en)
+[Orbis website](https://orbis.4-ox.com/?lang=en) · [Open Connector SDK & developer notebook](https://hi-orbis.github.io/orbis-connector-starter/?lang=en)
 
 Orbis is a private space for books, films and music. Open books directly on your device or stream films and music from a library you host.
 
@@ -16,7 +16,7 @@ Connect a book or media catalog you have permission to use, or bring your own se
 | Resource | What you can do |
 | --- | --- |
 | [Developer notebook & AI prompts](https://hi-orbis.github.io/orbis-connector-starter/?lang=en) | Choose a template, look up APIs and copy prompts. |
-| [Download Orbis](https://hi-orbis.github.io/?lang=en#download) | Check distribution channels. Downloads aren’t open yet, but you can start building connectors. |
+| [Download Orbis](https://github.com/Hi-Orbis/orbis-releases/releases/latest) | Get official Android and iOS release packages. |
 | [Full AI context (`llms-full.txt`)](https://hi-orbis.github.io/orbis-connector-starter/llms-full.txt) | Give your assistant the specification, templates and sanitized samples. |
 | [Official public domain feed (`index.json`)](https://hi-orbis.github.io/orbis-connector-starter/index.json) | Subscribe manually in Orbis and install only what you need. |
 | [Connector generator & templates](https://github.com/hi-orbis/orbis-connector-starter) | Create connectors, test offline and host your catalog. |

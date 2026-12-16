@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis 公式サイト](https://hi-orbis.github.io/?lang=ja) · [オープンなコネクタ SDK と開発者ガイド](https://hi-orbis.github.io/orbis-connector-starter/?lang=ja)
+[Orbis 公式サイト](https://orbis.4-ox.com/?lang=ja) · [オープンなコネクタ SDK と開発者ガイド](https://hi-orbis.github.io/orbis-connector-starter/?lang=ja)
 
 Orbis は、本と映画と音楽を楽しむためのプライベートライブラリです。端末にある本をそのまま開いたり、自分で管理するライブラリから映画や音楽を再生したりできます。
 
@@ -16,7 +16,7 @@ Orbis は、本と映画と音楽を楽しむためのプライベートライ�
 | リンク | できること |
 | --- | --- |
 | [開発者ガイドと AI プロンプト](https://hi-orbis.github.io/orbis-connector-starter/?lang=ja) | テンプレートの選択、API の確認、開発用プロンプトのコピー |
-| [Orbis をダウンロード](https://hi-orbis.github.io/?lang=ja#download) | 配布先の確認。アプリはまだ配布前ですが、コネクタ開発は始められます |
+| [Orbis をダウンロード](https://github.com/Hi-Orbis/orbis-releases/releases/latest) | Android・iOS 向け公式インストーラーを入手 |
 | [AI 向け仕様書（`llms-full.txt`）](https://hi-orbis.github.io/orbis-connector-starter/llms-full.txt) | 仕様、テンプレート、機密情報を除いたサンプルを AI アシスタントに渡す |
 | [公式のパブリックドメイン作品フィード（`index.json`）](https://hi-orbis.github.io/orbis-connector-starter/index.json) | Orbis で手動購読し、必要なものだけをインストール |
 | [コネクタ生成ツールとテンプレート集](https://github.com/hi-orbis/orbis-connector-starter) | コネクタの作成、オフラインでの検証、カタログのセルフホスティング |

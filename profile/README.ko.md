@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis 공식 웹사이트](https://hi-orbis.github.io/?lang=ko) · [오픈 커넥터 SDK 및 개발자 가이드](https://hi-orbis.github.io/orbis-connector-starter/?lang=ko)
+[Orbis 공식 웹사이트](https://orbis.4-ox.com/?lang=ko) · [오픈 커넥터 SDK 및 개발자 가이드](https://hi-orbis.github.io/orbis-connector-starter/?lang=ko)
 
 Orbis는 책과 영화, 음악을 즐기는 나만의 공간입니다. 기기에 저장한 책을 바로 열거나 직접 운영하는 라이브러리에서 영화와 음악을 재생할 수 있습니다.
 
@@ -16,7 +16,7 @@ Orbis는 책과 영화, 음악을 즐기는 나만의 공간입니다. 기기에
 | 바로가기 | 주요 기능 |
 | --- | --- |
 | [개발자 가이드 및 AI 프롬프트](https://hi-orbis.github.io/orbis-connector-starter/?lang=ko) | 템플릿 선택, API 조회, 개발용 프롬프트 복사 |
-| [Orbis 다운로드](https://hi-orbis.github.io/?lang=ko#download) | 배포 경로 확인. 아직 앱을 다운로드할 수 없지만 커넥터 개발은 시작할 수 있습니다. |
+| [Orbis 다운로드](https://github.com/Hi-Orbis/orbis-releases/releases/latest) | Android 및 iOS 공식 설치 패키지 다운로드 |
 | [AI용 전체 명세(`llms-full.txt`)](https://hi-orbis.github.io/orbis-connector-starter/llms-full.txt) | 명세와 템플릿, 민감한 정보를 제거한 샘플을 AI 도우미에 전달 |
 | [공식 퍼블릭 도메인 예제 피드(`index.json`)](https://hi-orbis.github.io/orbis-connector-starter/index.json) | Orbis에서 직접 구독하고 필요한 항목만 설치 |
 | [커넥터 생성 도구 및 템플릿 저장소](https://github.com/hi-orbis/orbis-connector-starter) | 커넥터 생성, 오프라인 검증, 카탈로그 자체 호스팅 |
