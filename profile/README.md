@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis 应用官网](https://hi.4-ox.com/?lang=zh-CN) · [开放连接器 SDK 与开发手册](https://hi-orbis.github.io/orbis-connector-starter/?lang=zh-CN)
+[Orbis 应用官网](https://orbis.4-ox.com/?lang=zh-CN) · [开放连接器 SDK 与开发手册](https://hi-orbis.github.io/orbis-connector-starter/?lang=zh-CN)
 
 Orbis 是个人阅读、影像与音乐空间。你可以直接打开本地书籍，也可以从自建目录播放电影和音乐。
 
