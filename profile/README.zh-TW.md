@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis 官方網站](https://orbis.4-ox.com/?lang=zh-TW) · [開放連接器 SDK 與開發手冊](https://hi-orbis.github.io/orbis-connector-starter/?lang=zh-TW)
+[Orbis 官方網站](https://hi.4-ox.com/?lang=zh-TW) · [開放連接器 SDK 與開發手冊](https://hi-orbis.github.io/orbis-connector-starter/?lang=zh-TW)
 
 Orbis 是收藏書籍、電影與音樂的私人空間。你可以直接開啟裝置上的書籍，也可以從自架的媒體庫播放電影和音樂。
 

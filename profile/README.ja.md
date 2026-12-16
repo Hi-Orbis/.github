@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis 公式サイト](https://orbis.4-ox.com/?lang=ja) · [オープンなコネクタ SDK と開発者ガイド](https://hi-orbis.github.io/orbis-connector-starter/?lang=ja)
+[Orbis 公式サイト](https://hi.4-ox.com/?lang=ja) · [オープンなコネクタ SDK と開発者ガイド](https://hi-orbis.github.io/orbis-connector-starter/?lang=ja)
 
 Orbis は、本と映画と音楽を楽しむためのプライベートライブラリです。端末にある本をそのまま開いたり、自分で管理するライブラリから映画や音楽を再生したりできます。
 

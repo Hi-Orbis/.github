@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis website](https://orbis.4-ox.com/?lang=en) · [Open Connector SDK & developer notebook](https://hi-orbis.github.io/orbis-connector-starter/?lang=en)
+[Orbis website](https://hi.4-ox.com/?lang=en) · [Open Connector SDK & developer notebook](https://hi-orbis.github.io/orbis-connector-starter/?lang=en)
 
 Orbis is a private space for books, films and music. Open books directly on your device or stream films and music from a library you host.
 

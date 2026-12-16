@@ -7,7 +7,7 @@
 
 ## Hi Orbis
 
-[Orbis 공식 웹사이트](https://orbis.4-ox.com/?lang=ko) · [오픈 커넥터 SDK 및 개발자 가이드](https://hi-orbis.github.io/orbis-connector-starter/?lang=ko)
+[Orbis 공식 웹사이트](https://hi.4-ox.com/?lang=ko) · [오픈 커넥터 SDK 및 개발자 가이드](https://hi-orbis.github.io/orbis-connector-starter/?lang=ko)
 
 Orbis는 책과 영화, 음악을 즐기는 나만의 공간입니다. 기기에 저장한 책을 바로 열거나 직접 운영하는 라이브러리에서 영화와 음악을 재생할 수 있습니다.
 
